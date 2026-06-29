@@ -1,0 +1,8 @@
+{
+  "capture_complete": {
+    "subtitle": "capturepoint.subtitle.capture_complete",
+    "sounds": [
+      { "name": "capturepoint:capture_complete", "stream": false }
+    ]
+  }
+}
