@@ -57,6 +57,47 @@ Perfect for PvP servers, mini-game networks, or just spicing up your survival wo
 
 > 💡 **Tip**: The more teammates in the zone, the faster you capture!
 
+## 📝 Commands
+
+All commands require OP permission level 2. Base command: `/cp`
+
+### Point Management
+
+| Command | Description |
+|---------|-------------|
+| `/cp point create <id> [red\|blue] [name]` | Create a new capture point at your location |
+| `/cp point remove <id>` | Remove an existing capture point |
+| `/cp point reset <id>` | Reset capture progress for a point |
+| `/cp point list` | List all capture points |
+| `/cp point info <id>` | Show detailed info about a point |
+| `/cp point tp <id>` | Teleport to a capture point |
+| `/cp point rename <id> <name>` | Rename a capture point |
+| `/cp point setspeed <id> <multiplier>` | Set capture speed multiplier (0.1-10) |
+| `/cp point setradius <id> <radiusX> <radiusZ>` | Set capture zone radius |
+| `/cp point capture <id> <red\|blue>` | Force capture a point for a team |
+| `/cp point require <id> <requiredId>` | Set prerequisite point that must be captured first |
+| `/cp point unrequire <id>` | Remove prerequisite requirement |
+
+### Team Management
+
+| Command | Description |
+|---------|-------------|
+| `/cp team join <red\|blue>` | Join a team |
+| `/cp team leave` | Leave your current team |
+| `/cp team add <player> <red\|blue>` | Add a player to a team |
+| `/cp team remove <player>` | Remove a player from their team |
+| `/cp team list` | List all players and their teams |
+| `/cp team info <red\|blue>` | Show team information |
+| `/cp team clear` | Clear all team assignments |
+
+### Game Control
+
+| Command | Description |
+|---------|-------------|
+| `/cp reset all` | Reset all capture points |
+| `/cp save` | Manually save capture point data |
+| `/cp load` | Reload capture point data from disk |
+
 ## 🛠️ Building from Source
 
 Want to contribute or build your own version? Here's how:
